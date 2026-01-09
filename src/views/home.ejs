@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CrAPP</title>
+  </head>
+  <body>
+    <h1>CrAPP</h1>
+
+    <ul>
+      <% pages.forEach(page => { %>
+        <li>
+          <a href="<%= page.url %>"><%= page.name %></a>
+        </li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
